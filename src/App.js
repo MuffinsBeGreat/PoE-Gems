@@ -9,11 +9,6 @@ import { getImageForDisplayName } from './components/GemImages';
 import logo from './images/gems/download.jpg';
 import gems from './gems.json';
 
-// TO DO
-// Read from the gems.json file
-// Get name, description, types, cast_time, stat_requirements
-// Get pictures of each gem card or the skill itself
-
 function App() {
   const [currentSkill, setCurrentSkill] = useState(null);
   const [showDetails, setShowDetails] = useState(false);
