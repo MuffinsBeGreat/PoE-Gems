@@ -8,7 +8,7 @@ const importAll = (r) => {
 };
 
 const images = importAll(require.context('../images/gems/skills', false, /\.(png|jpe?g|svg|webp)$/));
-6
+
 export const getImageForDisplayName = (displayName) => {
     if (!displayName) return null;
     const key = displayName.replace(/\s+/g, '_');
