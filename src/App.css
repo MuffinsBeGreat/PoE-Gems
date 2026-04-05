@@ -1,21 +1,23 @@
 .App {
   text-align: center;
+  background-color: #282c34;
+  min-height: 100vh;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
+/* @media (prefers-reduced-motion: no-preference) {
   .App-logo {
     animation: App-logo-spin infinite 20s linear;
   }
+} */
+
+.App-logo {
+  max-height: 40rem;
+  justify-content: center;
 }
 
 .App-header {
   background-color: #282c34;
-  min-height: 100vh;
+  min-height: auto;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -24,15 +26,165 @@
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.App-Component {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.App-Component .AutoCompleteText {
+  margin: 0;
+}
+
+.App-Component button {
+  height: 40px;
 }
 
 @keyframes App-logo-spin {
   from {
     transform: rotate(0deg);
   }
+
   to {
     transform: rotate(360deg);
   }
+}
+
+button {
+  cursor: pointer;
+  display: inline-block;
+  font-weight: 600;
+  text-align: center;
+  white-space: nowrap;
+  vertical-align: middle;
+  user-select: none;
+  border: 1px solid transparent;
+  border: none;
+  padding: 0.375rem 0.75rem;
+  font-size: 1rem;
+  line-height: 1.5;
+  border-radius: 0.25rem;
+  box-shadow: 0 0 2px 1px rgba(0, 0, 0, 0.3);
+  margin: 0.25rem;
+}
+
+#title {
+  color: blue;
+  vertical-align: text-top;
+}
+
+html {
+  background-color: #282c34;
+}
+
+input {
+  cursor: pointer;
+  display: inline-block;
+  font-weight: 600;
+  text-align: center;
+  white-space: nowrap;
+  vertical-align: middle;
+  user-select: text;
+  border: 1px solid transparent;
+  border: none;
+  padding: 0.375rem 1.2rem;
+  font-size: 1rem;
+  line-height: 1.5;
+  border-radius: 0.25rem;
+  box-shadow: 0 0 2px 1px rgba(0, 0, 0, 0.3);
+}
+
+
+
+
+:root{
+  --bg:#0b0f0f;
+  --panel:#071013;
+  --panel-border:#1b3a3a;
+  --accent:#7fe6d6;     /* title glow */
+  --title-text:#d7f7f2;
+  --subtle:#a8cfcf;
+  --gold:#ffd380;
+  --muted:#9fb7b7;
+  --red:#c84b3b;
+}
+
+.gem-card{
+  width: 360px;
+  background: linear-gradient(180deg, rgba(0,0,0,0.5), rgba(0,0,0,0.55));
+  border: 1px solid var(--panel-border);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.6), inset 0 1px 0 rgba(255,255,255,0.02);
+  color: var(--subtle);
+  font-family: "Georgia", "Times New Roman", serif;
+  padding: 18px 22px 20px;
+  position: relative;
+  border-radius: 4px;
+  background-color: var(--panel);
+}
+
+/* header bar */
+.gem-card__header{
+  background: linear-gradient(180deg, rgba(20,60,60,0.12), rgba(0,0,0,0));
+  color: var(--title-text);
+  text-align: center;
+  font-weight: 700;
+  letter-spacing: 1px;
+  padding: 8px 12px;
+  font-size: 18px;
+  text-transform: capitalize;
+  border-radius: 2px;
+  margin: -18px -22px 12px;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.03);
+  border-bottom: 1px solid rgba(255,255,255,0.03);
+}
+
+/* thin decorative rule below header */
+.gem-card__divider{
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.06), transparent);
+  margin: 10px 0;
+}
+
+/* groups */
+.gem-card__meta{ text-align:center; color:var(--muted); font-size:13px; margin-bottom:8px; }
+.gem-card__icon{
+  display:block;
+  width:78px; height:78px;
+  margin: 10px auto 8px;
+  border-radius:8px;
+  overflow:hidden;
+  border:1px solid rgba(255,255,255,0.03);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.6);
+}
+.gem-card__icon img{ width:100%; height:100%; object-fit:cover; display:block; }
+
+/* stat groups */
+.gem-card__group{ margin:10px 0; font-size:14px; line-height:1.45; }
+.gem-card__group .label{ color:var(--muted); text-transform:uppercase; font-size:11px; display:block; margin-bottom:6px; }
+.gem-card__value{ color:var(--subtle); }
+
+/* highlighted lines */
+.gem-card__highlight{ color: #bfe9ff; text-align:center; font-weight:700; margin:10px 0; }
+
+/* support icon box (the red "Icon: F") */
+.gem-card__icon-box{
+  display:inline-block;
+  background: linear-gradient(180deg,#7a1f1f,#420b0b);
+  color:#fff;
+  padding:2px 6px;
+  border-radius:4px;
+  font-weight:700;
+  margin:0 4px;
+  box-shadow: inset 0 -2px 6px rgba(0,0,0,0.5);
+  font-family: "Arial", sans-serif;
+}
+
+/* small italic help text */
+.gem-card__help{ font-style:italic; color:var(--muted); font-size:13px; margin-top:10px; }
+
+/* bottom ornament */
+.gem-card__ornament{
+  width:48px; height:48px;
+  margin:14px auto 0;
+  display:block;
 }
